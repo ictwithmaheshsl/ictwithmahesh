@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ICT With Mahesh</string>
+    <string name="app_tagline_si">සා/පෙළ සහ උ/පෙළ තොරතුරු හා සන්නිවේදන තාක්ෂණය</string>
+    <string name="app_tagline_en">G.C.E. O/L &amp; A/L ICT Learning Hub</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_home_si">මුල් පිටුව</string>
+    <string name="nav_home_en">Home</string>
+    <string name="nav_lessons_si">පාඩම්</string>
+    <string name="nav_lessons_en">Lessons</string>
+    <string name="nav_exams_si">විභාග / MCQ</string>
+    <string name="nav_exams_en">Exams</string>
+    <string name="nav_library_si">වීඩියෝ / සුරැකි</string>
+    <string name="nav_library_en">Videos</string>
+
+    <!-- Common Actions -->
+    <string name="cd_back">Go back</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_complete">Mark lesson completed</string>
+    <string name="cd_refresh">Reload page</string>
+    <string name="cd_open_browser">Open in browser</string>
+    <string name="cd_share">Share link</string>
+    <string name="cd_search">Search lessons</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_language_toggle">Toggle language</string>
+    <string name="cd_theme_toggle">Toggle dark theme</string>
+    <string name="cd_web_back">Previous page</string>
+    <string name="cd_web_forward">Next page</string>
+    <string name="cd_hero_banner">ICT With Mahesh learning hub banner</string>
+    <string name="cd_cert_banner">Python Certificate online examination banner</string>
+</resources>

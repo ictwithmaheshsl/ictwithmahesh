@@ -1,0 +1,6 @@
+{
+  "name": "ICT With Mahesh",
+  "description": "Sri Lankan O/L & A/L ICT learning hub powered by ictwithmahesh.online — Grades 10–13 short notes, interactive quizzes, MCQ banks, Python Certificate, and YouTube lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
